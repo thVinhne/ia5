@@ -15,3 +15,13 @@ Asked for: Review the draft specification against the checklist and prepare PROM
 Kept: Pending student review of this record.
 Changed: No specification changes made in this review.
 Rejected: No specification content rejected in this review; static checks listed above were performed, but runtime examples remain unverified; tracked source and protected files matched the starter.
+
+
+## 2026-12-03 — P1 reviews API implementation
+Tool: Assistant used for implementation; tool and model not confirmed in the available record.
+Asked for: Implement the reviews API according to the committed docs/api/ specification, without modifying protected files or making commits.
+Kept: The generated implementation in src/app.js, subject to the student's final review.
+Changed: No implementation edits by the student were reported after the assistant's response.
+Rejected: No generated implementation changes were reported as rejected; the student reviewed the diff and ran the checks below.
+Verification: The student reported npm test: 24 passed, 0 failed; contract-check: 58/58, 0 FAIL, endpoint coverage 5/5; contract-check --strict-values: 58/58, 0 FAIL, endpoint coverage 5/5. The student also reported that the additional checks passed; a POST of [] to /api/products/cap/reviews visibly returned 400 VALIDATION with author, rating and text field errors. The student reviewed the git diff; the displayed protected-file diff contained no output, although its exit code was not provided.
+Record: Results above are based on output and reports supplied by the student. Whether each contract-check run followed a fresh restart is not shown in the supplied output. The student supplied the verbatim P1 request; it was added to PROMPT.md after the request was sent and after implementation.
